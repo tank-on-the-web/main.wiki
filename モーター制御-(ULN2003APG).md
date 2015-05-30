@@ -6,3 +6,5 @@
 - [DCモーターの制御](http://www.robometricschool.com/2013/12/driver-dc-motor-using-ic-uln2003a.html)
 
 ![回路図](https://raw.githubusercontent.com/tank-on-the-web/main/master/img/driverdcmotor.png)
+
+モーターを ON/OFF するスイッチ。電圧分けられる？
